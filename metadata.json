@@ -1,0 +1,6 @@
+{
+  "name": "3D ภารกิจวิศวกรพิชิตน้ำท่วมถนน",
+  "description": "เกม 3 มิติแนวการศึกษาเกี่ยวกับกระบวนการออกแบบเชิงวิศวกรรมในการแก้ไขปัญหาน้ำท่วมขังถนนเมื่อฝนตกหนัก โดย นายโชติภณ เยียวรัมย์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
